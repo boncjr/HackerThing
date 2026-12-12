@@ -1,13 +1,13 @@
 # HackerThing
 
-A two-window Windows console demo: an ASCII alien beside the live `ascii.live` animation.
+A two-window console demo: an ASCII alien beside the live `ascii.live` animation. Both demo panes open as Command Prompt windows.
 
-## Run without saving a script file
+## Run from Command Prompt without saving a script file
 
-Open PowerShell and paste:
+Open Command Prompt and paste:
 
-```powershell
-iex (irm https://raw.githubusercontent.com/boncjr/HackerThing/main/HackerThing.ps1)
+```cmd
+powershell.exe -NoProfile -Command "iex (irm https://raw.githubusercontent.com/boncjr/HackerThing/main/HackerThing.ps1)"
 ```
 
-PowerShell fetches the script into memory and evaluates it. The script creates no files. Windows may still use normal memory, cache, or paging while it runs. The live animation streams from `ascii.live` and needs internet access. Close either demo window to exit.
+PowerShell fetches the script into memory; it creates no script files. The alien and live animation open in separate Command Prompt windows and are arranged side by side for the current display. The live animation streams from `ascii.live` and needs internet access. Close either demo window to exit.

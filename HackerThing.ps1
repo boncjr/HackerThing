@@ -13,7 +13,7 @@ public static class HTWin {
  [DllImport("user32.dll")] public static extern bool MoveWindow(IntPtr h,int x,int y,int w,int z,bool r);
 }
 "@
-$child = @'
+$child = '$half=' + $half + '; $rightWidth=' + $rightWidth + '; $screenHeight=' + $screen.Height + "`n" + @'
 $Host.UI.RawUI.WindowTitle = 'ascii.live - live animation'
 $Host.UI.RawUI.ForegroundColor = 'Cyan'
 $Host.UI.RawUI.BackgroundColor = 'Black'
@@ -26,7 +26,7 @@ public static class HTChildWin {
  [DllImport("user32.dll")] public static extern bool MoveWindow(IntPtr h,int x,int y,int w,int z,bool r);
 }
 "@
-[HTChildWin]::MoveWindow([HTChildWin]::GetConsoleWindow(),$using:half,0,$using:rightWidth,$using:screen.Height,$true) | Out-Null
+[HTChildWin]::MoveWindow([HTChildWin]::GetConsoleWindow(),$half,0,$rightWidth,$screenHeight,$true) | Out-Null
 Clear-Host
 Write-Host 'ASCII.LIVE // LIVE STREAM' -ForegroundColor Cyan
 Write-Host 'Streaming animation from ascii.live. Close this window to stop.' -ForegroundColor DarkGray

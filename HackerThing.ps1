@@ -43,7 +43,8 @@ Start-Pane 'sys@local-index' 'Yellow' $leftW $paneH $sideW $paneH $sideCols $pan
 Start-Sleep -Milliseconds 350
 Start-Pane 'demo@event-feed' 'Magenta' $leftW ($paneH*2) $sideW ($h-$paneH*2) $sideCols $panePxRows $telemetry
 Set-ConsoleLayout 0 0 $leftW $h $leftCols $leftRows
-$Host.UI.RawUI.WindowTitle='HackerThing // LOCAL DEMO'+$Host.UI.RawUI.ForegroundColor='Green'
+$Host.UI.RawUI.WindowTitle='HackerThing // LOCAL DEMO'
+$Host.UI.RawUI.ForegroundColor='Green'
 Clear-Host
 $alien=@'
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@

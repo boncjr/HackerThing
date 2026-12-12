@@ -1,15 +1,15 @@
 # HackerThing
 
-A Windows console ASCII alien and themed terminal demo.
+A colorful Windows console demo with an ASCII alien, live `ascii.live` animation, and three tiled side panels.
 
-## Run it
+## Run without saving a script file
 
-In Command Prompt or PowerShell, paste this single line:
+Open PowerShell and paste this one line:
 
 ```powershell
-git clone https://github.com/boncjr/HackerThing.git; Set-Location HackerThing; .\run.bat
+iex (irm https://raw.githubusercontent.com/boncjr/HackerThing/main/HackerThing.ps1)
 ```
 
-Or, after cloning, double-click `run.bat`.
+PowerShell fetches the script into memory and evaluates it. The script itself does not create or delete files. Windows may still use its normal memory, cache, and paging mechanisms while it runs. The live ASCII panel streams from `ascii.live`, so that panel needs internet access.
 
-The launcher starts `DuckyScriptTeST.bat` from the same folder, so it does not depend on a fixed install path. The demo uses Windows Command Prompt, PowerShell for screen-size detection, and Windows `curl` for the optional live ASCII animation.
+Close the demo windows to exit. The file index panel is read-only and the event feed is simulated.
